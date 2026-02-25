@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Matematik Sözlüğü</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📘 Lise Matematik Sözlüğü</h1>
+
+<div class="alphabet">
+    <button onclick="filterLetter('A')">A</button>
+    <button onclick="filterLetter('B')">B</button>
+    <button onclick="filterLetter('C')">C</button>
+</div>
+
+<div class="dictionary">
+
+    <div class="term" data-letter="A">
+        <h2>Asal Sayı</h2>
+        <p>1 ve kendisi dışında böleni olmayan doğal sayılardır.</p>
+    </div>
+
+    <div class="term" data-letter="A">
+        <h2>Açı</h2>
+        <p>Ortak başlangıç noktasına sahip iki ışının oluşturduğu geometrik şekildir.</p>
+    </div>
+
+    <div class="term" data-letter="B">
+        <h2>Binom</h2>
+        <p>İki terimli cebirsel ifadedir. Örneğin: (a+b)</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background-color: #f4f6f8;
+}
+
+h1 {
+    text-align: center;
+}
+
+.alphabet {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 8px 12px;
+    margin: 5px;
+    border: none;
+    background-color: #0077cc;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #005fa3;
+}
+
+.term {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+function filterLetter(letter) {
+    let terms = document.querySelectorAll(".term");
+
+    terms.forEach(term => {
+        if (term.getAttribute("data-letter") === letter) {
+            term.style.display = "block";
+        } else {
+            term.style.display = "none";
+        }
+    });
+}
