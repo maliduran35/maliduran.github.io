@@ -1,10 +1,41 @@
 <!DOCTYPE html>
-<html>
+<html lang="tr">
 <head>
-    <title>Benim Web Sitem</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Görsel Matematik Sözlüğü (9, 10, 11, 12. Sınıf)</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Merhaba Dünya!</h1>
-    <p>Bu site GitHub Pages ile yayınlandı.</p>
+
+    <header>
+    <h1>Görsel Matematik Sözlüğü</h1>
+    <p>Sınıf seviyenizi seçin ve öğrenmek istediğiniz kavramın üzerine tıklayın.</p>
+    
+    <!-- Arama Çubuğu -->
+    <div class="search-container">
+        <input type="text" id="search-input" placeholder="Matematiksel kavram ara... (Örn: Açı, Türev, Küme)">
+    </div>
+
+    <nav id="class-selector">
+        <!-- Sınıf butonları script.js tarafından otomatik oluşturulur -->
+    </nav>
+</header>
+
+    <main id="gallery-container">
+        <!-- Kartlar ve temalar buraya yüklenecektir -->
+    </main>
+
+    <!-- Detay Açıklama Penceresi (Modal Pop-up) -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-btn">&times;</span>
+            <img id="modal-img" src="" alt="Görsel">
+            <h2 id="modal-title"></h2>
+            <p id="modal-desc"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>

@@ -1,0 +1,1396 @@
+{
+    "10.sınıf": {
+        "1.Tema-Geometrik Şekiller": [
+            {
+                "title": "Alan",
+                "img": "images/10. sınıf/1.Tema-Geometrik Şekiller/Alan.png",
+                "description": "Kapalı bir geometrik şeklin veya yüzeyin düzlemde kapladığı bölgenin büyüklüğüdür."
+            },
+            {
+                "title": "Ağırlık Merkezi",
+                "img": "images/10. sınıf/1.Tema-Geometrik Şekiller/Ağırlık_Merkezi.png",
+                "description": "Üçgenin üç kenarortayının kesiştiği özel noktadır. Kenarortayları 1'e 2 oranında böler."
+            },
+            {
+                "title": "Birim Çember",
+                "img": "images/10. sınıf/1.Tema-Geometrik Şekiller/Birim_Çember.png",
+                "description": "Analitik düzlemde merkezi orijin (0,0) ve yarıçapı 1 birim olan çemberdir."
+            },
+            {
+                "title": "Dış Açıortay",
+                "img": "images/10. sınıf/1.Tema-Geometrik Şekiller/Dış_Açıortay.png",
+                "description": "Üçgenin bir dış açısını iki eşit parçaya bölen ışındır."
+            },
+            {
+                "title": "Dış Teğet Çember",
+                "img": "images/10. sınıf/1.Tema-Geometrik Şekiller/Dış_Teğet_Çember.png",
+                "description": "Üçgenin bir kenarına dıştan, diğer iki kenarının uzantılarına içten teğet olan çemberdir."
+            },
+            {
+                "title": "Kenar Orta Dikme",
+                "img": "images/10. sınıf/1.Tema-Geometrik Şekiller/Kenar_Orta_Dikme .png",
+                "description": "Üçgenin bir kenarının orta noktasından geçen ve o kenara dik olan doğru parçasıdır."
+            },
+            {
+                "title": "Kosinüs Teoremi",
+                "img": "images/10. sınıf/1.Tema-Geometrik Şekiller/Kosinüs_Teoremi.png",
+                "description": "Bir üçgende bir kenarın karesinin, diğer iki kenarın kareleri toplamı ile bu kenarlar ve aralarındaki açının kosinüsünün çarpımının iki katının farkına eşit olduğunu belirten teoremdir (a² = b² + c² - 2bc.cosA)."
+            },
+            {
+                "title": "Sinüs Teoremi",
+                "img": "images/10. sınıf/1.Tema-Geometrik Şekiller/Sinüs_Teoremi.png",
+                "description": "Bir üçgende kenar uzunluklarının, o kenarların karşısındaki açıların sinüs değerlerine oranının sabit ve çevrel çemberin çapına eşit olduğunu ifade eden bağıntıdır."
+            },
+            {
+                "title": "Trigonometrik Oranlar",
+                "img": "images/10. sınıf/1.Tema-Geometrik Şekiller/Trigonometrik_Oranlar.png",
+                "description": "Dik üçgende kenarların birbirine oranlanmasıyla elde edilen sinüs, kosinüs, tanjant ve kotanjant değerleridir."
+            },
+            {
+                "title": "Yönlü Açı",
+                "img": "images/10. sınıf/1.Tema-Geometrik Şekiller/Yönlü_Açı.png",
+                "description": "Başlangıç ve bitiş kenarları belirlenmiş açıdır. Saat yönünün tersi pozitif, saat yönü ise negatif yön kabul edilir."
+            },
+            {
+                "title": "Yükseklik",
+                "img": "images/10. sınıf/1.Tema-Geometrik Şekiller/Yükseklik.png",
+                "description": "Bir üçgenin bir köşesinden karşı kenara veya karşı kenarın uzantısına indirilen dik doğru parçasıdır."
+            },
+            {
+                "title": "Çevrel Çember",
+                "img": "images/10. sınıf/1.Tema-Geometrik Şekiller/Çevrel_Çember.png",
+                "description": "Üçgenin tüm köşelerinden geçen ve merkezi kenar orta dikmelerin kesişim noktası olan çemberdir."
+            },
+            {
+                "title": "İç Açıortay",
+                "img": "images/10. sınıf/1.Tema-Geometrik Şekiller/İç_Açıortay.png",
+                "description": "Üçgenin bir iç açısını iki eşit parçaya bölen ve karşı kenarı iki orantılı parçaya ayıran doğru parçasıdır."
+            },
+            {
+                "title": "İç Teğet Çember",
+                "img": "images/10. sınıf/1.Tema-Geometrik Şekiller/İç_Teğet_Çember.png",
+                "description": "Üçgenin tüm kenarlarına içten teğet olan ve merkezi iç açıortayların kesişim noktası olan çemberdir."
+            }
+        ],
+        "2.Tema-İstatistiksel Araştırma Süreçleri": [
+            {
+                "title": "Koşullu Göreli Sıklıklar",
+                "img": "images/10. sınıf/2.Tema-İstatistiksel Araştırma Süreçleri/Koşullu_Göreli_Sıklıklar.png",
+                "description": "Belirli bir kategorik değişkenin gerçekleşmesi koşulu altında diğer kategorinin ortaya çıkma oranını ifade eden frekans değeridir."
+            },
+            {
+                "title": "Kümeli Sütun Grafikleri",
+                "img": "images/10. sınıf/2.Tema-İstatistiksel Araştırma Süreçleri/Kümeli_Sütun_Grafikleri.png",
+                "description": "Birden fazla veri grubunun veya kategorik değişkenin yan yana sütunlar halinde karşılaştırılmasını sağlayan grafik türüdür."
+            },
+            {
+                "title": "Veri Dağılımları",
+                "img": "images/10. sınıf/2.Tema-İstatistiksel Araştırma Süreçleri/Veri_Dağılımları.png",
+                "description": "Toplanan verilerin değişkenlik gösterdiği aralıkları, tepe değerlerini ve merkeze yayılım şeklini gösteren düzendir."
+            },
+            {
+                "title": "İki Kategorik Değişken",
+                "img": "images/10. sınıf/2.Tema-İstatistiksel Araştırma Süreçleri/İki_Kategorik_Değişken.png",
+                "description": "Niteliksel nitelikte olan ve birbirleriyle ilişkileri iki yönlü çapraz tablolarda incelenen iki farklı veri grubudur."
+            },
+            {
+                "title": "İlişkililik",
+                "img": "images/10. sınıf/2.Tema-İstatistiksel Araştırma Süreçleri/İlişkililik.png",
+                "description": "İki farklı değişkenin değerleri arasında gözlemlenen bağımlılık veya birlikte değişme eğilimidir."
+            }
+        ],
+        "3.Tema-Sayılar": [
+            {
+                "title": "Aralarında Asal",
+                "img": "images/10. sınıf/3.Tema-Sayılar/Aralarında_Asal.png",
+                "description": "1'den başka pozitif ortak böleni olmayan iki veya daha fazla tam sayının durumudur."
+            },
+            {
+                "title": "Asal Sayı",
+                "img": "images/10. sınıf/3.Tema-Sayılar/Asal_Sayı.png",
+                "description": "Sadece 1'e ve kendisine bölünebilen 1'den büyük pozitif tam sayılardır (2, 3, 5, 7, 11...)."
+            },
+            {
+                "title": "Bölme,Bölen,Bölüm,Kalan",
+                "img": "images/10. sınıf/3.Tema-Sayılar/Bölme,Bölen,Bölüm,Kalan.png",
+                "description": "A = B . Q + K bağıntısında A bölünen, B bölen, Q bölüm ve K kalandır (0 ≤ K < B)."
+            },
+            {
+                "title": "Bölünebilme",
+                "img": "images/10. sınıf/3.Tema-Sayılar/Bölünebilme.png",
+                "description": "Bir tam sayının başka bir tam sayıya kalansız (kalanın 0 olması durumu) tam bölünebilmesidir."
+            },
+            {
+                "title": "EBOB(En Büyük Ortak Bölen)",
+                "img": "images/10. sınıf/3.Tema-Sayılar/EBOB(En Büyük Ortak Bölen).png",
+                "description": "İki veya daha fazla tam sayıyı aynı anda bölebilen en büyük pozitif tam sayıdır."
+            },
+            {
+                "title": "EKOK(En Küçük Ortak Kat)",
+                "img": "images/10. sınıf/3.Tema-Sayılar/EKOK(En Küçük Ortak Kat).png",
+                "description": "İki veya daha fazla pozitif tam sayının ortak katı olan en küçük pozitif tam sayıdır."
+            },
+            {
+                "title": "Kat ve Ortak Kat",
+                "img": "images/10. sınıf/3.Tema-Sayılar/Kat_ve_Ortak_Kat.png",
+                "description": "Bir sayının bir tam sayıyla çarpılmasıyla elde edilen tam katlar ve birden çok sayının ortak olan katlarıdır."
+            },
+            {
+                "title": "Çarpan ve Bölen",
+                "img": "images/10. sınıf/3.Tema-Sayılar/Çarpan_ve_Bölen.png",
+                "description": "Bir pozitif tam sayıyı kalansız bölen sayılara o sayının çarpanları veya bölenleri denir."
+            }
+        ],
+        "4.Tema-Nicelikler ve Değişim": [
+            {
+                "title": "Artanlık-Azalırlık",
+                "img": "images/10. sınıf/4.Tema-Nicelikler ve Değişim/Artanlık-Azalırlık.png",
+                "description": "Girdi değerleri arttıkça çıktı değerleri artan fonksiyonlara artan, azalan fonksiyonlara ise azalan fonksiyon denir."
+            },
+            {
+                "title": "Birebirlik",
+                "img": "images/10. sınıf/4.Tema-Nicelikler ve Değişim/Birebirlik.png",
+                "description": "Tanım kümesindeki her farklı elemanın görüntü kümesinde farklı bir elemanla eşleşmesi durumudur."
+            },
+            {
+                "title": "Fonksiyon",
+                "img": "images/10. sınıf/4.Tema-Nicelikler ve Değişim/Fonksiyon.png",
+                "description": "Tanım kümesindeki her elemanı değer kümesindeki yalnız bir elemana eşleyen eşleme bağıntısıdır."
+            },
+            {
+                "title": "Fonksiyonun Sıfırı",
+                "img": "images/10. sınıf/4.Tema-Nicelikler ve Değişim/Fonksiyonun_Sıfırı.png",
+                "description": "Fonksiyonun sonucunu sıfır yapan, yani grafiğin x eksenini kestiği noktalara ait x değerleridir."
+            },
+            {
+                "title": "Fonksiyonun İşareti",
+                "img": "images/10. sınıf/4.Tema-Nicelikler ve Değişim/Fonksiyonun_İşareti.png",
+                "description": "Fonksiyon grafiğinin x ekseninin üstünde kaldığı bölgelerde pozitif, altında kaldığı bölgelerde ise negatif değerler alması durumudur."
+            },
+            {
+                "title": "Karekök Fonksiyonu",
+                "img": "images/10. sınıf/4.Tema-Nicelikler ve Değişim/Karekök_Fonksiyonu.png",
+                "description": "Tanım kümesi negatif olmayan gerçek sayılardan oluşan f(x) = √x şeklindeki fonksiyondur."
+            },
+            {
+                "title": "Karesel Fonksiyon",
+                "img": "images/10. sınıf/4.Tema-Nicelikler ve Değişim/Karesel_Fonksiyon.png",
+                "description": "f(x) = ax² + bx + c şeklinde tanımlanan ikinci dereceden fonksiyon türüdür."
+            },
+            {
+                "title": "Maksimum-Minimum Değerleri",
+                "img": "images/10. sınıf/4.Tema-Nicelikler ve Değişim/Maksimum-Minimum_Değerleri.png",
+                "description": "Bir fonksiyonun tanımlı olduğu aralıkta alabileceği en büyük (maksimum) ve en küçük (minimum) y değerleridir."
+            },
+            {
+                "title": "Maksimum-Minimum Noktaları",
+                "img": "images/10. sınıf/4.Tema-Nicelikler ve Değişim/Maksimum-Minimum_Noktaları.png",
+                "description": "Fonksiyonun en büyük veya en küçük değerlerini aldığı (x, y) koordinat noktalarıdır."
+            },
+            {
+                "title": "Rasyonel Fonksiyon",
+                "img": "images/10. sınıf/4.Tema-Nicelikler ve Değişim/Rasyonel_Fonksiyon.png",
+                "description": "İki polinomun oranı biçiminde P(x)/Q(x) şeklinde yazılan ve paydayı sıfır yapan değerler hariç tanımlı fonksiyonlardır."
+            },
+            {
+                "title": "Simetri Doğrusu",
+                "img": "images/10. sınıf/4.Tema-Nicelikler ve Değişim/Simetri_Doğrusu.png",
+                "description": "Parabolün veya simetrik bir grafiğin tam ortasından geçerek grafiği iki eş parçaya bölen doğru parçasıdır."
+            },
+            {
+                "title": "Teklik-Çiftlik",
+                "img": "images/10. sınıf/4.Tema-Nicelikler ve Değişim/Teklik-Çiftlik.png",
+                "description": "f(-x) = f(x) şartını sağlayan fonksiyonlar çift (y eksenine simetrik), f(-x) = -f(x) şartını sağlayanlar ise tek (orijine simetrik) fonksiyondur."
+            },
+            {
+                "title": "Ters Fonksiyon",
+                "img": "images/10. sınıf/4.Tema-Nicelikler ve Değişim/Ters_Fonksiyon.png",
+                "description": "Bire bir ve örten bir f fonksiyonunun girdi ve çıktı değerlerinin yer değiştirmesiyle elde edilen f⁻¹ fonksiyonudur."
+            },
+            {
+                "title": "Örtenlik",
+                "img": "images/10. sınıf/4.Tema-Nicelikler ve Değişim/Örtenlik.png",
+                "description": "Değer kümesindeki her elemanın tanım kümesinden en az bir elemanla eşleşmesi ve boşta eleman kalmaması durumudur."
+            }
+        ],
+        "5.Tema-Sayma,Algoritma ve Bilişim": [
+            {
+                "title": "Algoritma",
+                "img": "images/10. sınıf/5.Tema-Sayma,Algoritma ve Bilişim/Algoritma.png",
+                "description": "Belirli bir problemi çözmek veya bir amaca ulaşmak için adım adım tasarlanan sonlu işlem yoludur."
+            },
+            {
+                "title": "Faktöriyel",
+                "img": "images/10. sınıf/5.Tema-Sayma,Algoritma ve Bilişim/Faktöriyel.png",
+                "description": "1'den n'ye kadar olan pozitif tam sayıların ardışık çarpımıdır (n! = 1 . 2 . 3 ... n)."
+            },
+            {
+                "title": "Sayma",
+                "img": "images/10. sınıf/5.Tema-Sayma,Algoritma ve Bilişim/Sayma.png",
+                "description": "Eşleme yoluyla sayma, toplama yoluyla sayma ve çarpma yoluyla sayma gibi yöntemlerle bir kümenin eleman sayısını belirleme işlemidir."
+            },
+            {
+                "title": "Seçme Sayısı",
+                "img": "images/10. sınıf/5.Tema-Sayma,Algoritma ve Bilişim/Seçme_Sayısı.png",
+                "description": "Sıralama önemsemeden n elemanlı bir kümeden r eleman seçme sayısıdır (Kombinasyon)."
+            },
+            {
+                "title": "Sıralama Sayısı",
+                "img": "images/10. sınıf/5.Tema-Sayma,Algoritma ve Bilişim/Sıralama_Sayısı.png",
+                "description": "Elemanların belirli bir sıra gözetilerek dizilmesi işlemidir (Permütasyon)."
+            }
+        ],
+        "6.Tema-Analitik İnceleme": [
+            {
+                "title": "Dik Koordinat Sistemi",
+                "img": "images/10. sınıf/6.Tema-Analitik İnceleme/Dik_Koordinat_Sistemi.png",
+                "description": "Birbirine dik iki sayı doğrusunun 0 (orijin) noktasında kesişmesiyle oluşan düzlemdir."
+            },
+            {
+                "title": "Doğru",
+                "img": "images/10. sınıf/6.Tema-Analitik İnceleme/Doğru.png",
+                "description": "İki yönde sonsuza kadar giden, aynı doğrultudaki noktalar kümesidir."
+            },
+            {
+                "title": "Eğim",
+                "img": "images/10. sınıf/6.Tema-Analitik İnceleme/Eğim.png",
+                "description": "Bir doğrunun x ekseni ile pozitif yönde yaptığı açının tanjant değeridir (m = tan α)."
+            },
+            {
+                "title": "Kesişme",
+                "img": "images/10. sınıf/6.Tema-Analitik İnceleme/Kesişme.png",
+                "description": "Eğimleri farklı iki doğrunun düzlemde tek bir ortak noktada karşılaşmasıdır."
+            },
+            {
+                "title": "Paralellik",
+                "img": "images/10. sınıf/6.Tema-Analitik İnceleme/Paralellik.png",
+                "description": "Eğimleri eşit olan ve düzlemde hiçbir ortak noktası bulunmayan doğruların durumudur."
+            },
+            {
+                "title": "Çakışma",
+                "img": "images/10. sınıf/6.Tema-Analitik İnceleme/Çakışma.png",
+                "description": "Eğimleri ve geçtikleri tüm noktaları aynı olan, üst üste gelen iki doğrunun durumudur."
+            }
+        ],
+        "7.Tema-Veriden Olasılığa": [
+            {
+                "title": "Bayes Teoremi",
+                "img": "images/10. sınıf/7.Tema-Veriden Olasılığa/Bayes_Teoremi.png",
+                "description": "Bir olayın gerçekleştiği bilindiğinde, bu olaya sebep olan durumların olasılığını hesaplayan koşullu olasılık teoremdir."
+            },
+            {
+                "title": "Bağımlı Olay",
+                "img": "images/10. sınıf/7.Tema-Veriden Olasılığa/Bağımlı_Olay.png",
+                "description": "Bir olayın gerçekleşmesinin, diğer olayın gerçekleşme olasılığını doğrudan etkilediği durumdur."
+            },
+            {
+                "title": "Bağımsız Olay",
+                "img": "images/10. sınıf/7.Tema-Veriden Olasılığa/Bağımsız_Olay.png",
+                "description": "Bir olayın gerçekleşmesinin, başka bir olayın gerçekleşme olasılığını hiçbir şekilde etkilemediği olaylardır."
+            },
+            {
+                "title": "Koşullu Olasılık",
+                "img": "images/10. sınıf/7.Tema-Veriden Olasılığa/Koşullu_Olasılık.png",
+                "description": "A olayının, B olayının gerçekleşmiş olması koşulu altındaki olasılığıdır [P(A|B)]."
+            }
+        ]
+    },
+    "11.sınıf": {
+        "1.Tema-Trigonometri": [
+            {
+                "title": "Dakika",
+                "img": "images/11. sınıf/1.Tema-Trigonometri/Dakika.png",
+                "description": "1 derecelik açının 60'ta birine eşit olan açı ölçü birimidir (1° = 60')."
+            },
+            {
+                "title": "Derece",
+                "img": "images/11. sınıf/1.Tema-Trigonometri/Derece.png",
+                "description": "Bir çemberin 360'ta birini gören merkez açının ölçüsüdür (1°)."
+            },
+            {
+                "title": "Esas Ölçü",
+                "img": "images/11. sınıf/1.Tema-Trigonometri/Esas_Ölçü.png",
+                "description": "Bir açının [0, 360°) veya [0, 2π) aralığındaki karşılığıdır."
+            },
+            {
+                "title": "Periyodik Fonksiyon",
+                "img": "images/11. sınıf/1.Tema-Trigonometri/Periyodik_Fonksiyon.png",
+                "description": "Belirli aralıklarda aynı değerleri tekrarlayan fonksiyon türüdür [f(x + T) = f(x)]."
+            },
+            {
+                "title": "Periyot",
+                "img": "images/11. sınıf/1.Tema-Trigonometri/Periyot.png",
+                "description": "Periyodik bir fonksiyonun değerlerinin tekrar etmeye başladığı en küçük pozitif T reel sayısıdır."
+            },
+            {
+                "title": "Radyan",
+                "img": "images/11. sınıf/1.Tema-Trigonometri/Radyan.png",
+                "description": "Çemberde yarıçap uzunluğundaki yayı gören merkez açının ölçüsüdür (2π radyan = 360°)."
+            },
+            {
+                "title": "Saniye",
+                "img": "images/11. sınıf/1.Tema-Trigonometri/Saniye.png",
+                "description": "1 dakikalık açının 60'ta birine eşit olan açı ölçü birimidir (1' = 60'')."
+            },
+            {
+                "title": "Trigonometrik Fonksiyon",
+                "img": "images/11. sınıf/1.Tema-Trigonometri/Trigonometrik_Fonksiyon.png",
+                "description": "Açı ölçülerini gerçek sayılara eşleyen sinx, cosx, tanx, cotx gibi fonksiyonlardır."
+            },
+            {
+                "title": "Yönlü Açı",
+                "img": "images/11. sınıf/1.Tema-Trigonometri/Yönlü_Açı.png",
+                "description": "Dönme yönü belirlenmiş (pozitif veya negatif yönlü) açıdır."
+            }
+        ],
+        "2.Tema-Analitik Geometri": [
+            {
+                "title": "Analitik Düzlem",
+                "img": "images/11. sınıf/2.Tema-Analitik Geometri/Analitik_Düzlem.png",
+                "description": "Noktaların dik koordinat sistemi ile eşleştiği iki boyutlu düzlemdir."
+            },
+            {
+                "title": "Doğrunun Eğimi",
+                "img": "images/11. sınıf/2.Tema-Analitik Geometri/Doğrunun_Eğimi.png",
+                "description": "Doğrunun x ekseniyle yaptığı pozitif yönlü eğim açısının tanjantıdır."
+            },
+            {
+                "title": "Eğim Açısı",
+                "img": "images/11. sınıf/2.Tema-Analitik Geometri/Eğim_Açısı.png",
+                "description": "Bir doğrunun x ekseninin pozitif yönüyle yaptığı [0, 180°) aralığındaki açıdır."
+            },
+            {
+                "title": "İki Doğrunun Dikliği",
+                "img": "images/11. sınıf/2.Tema-Analitik Geometri/İki_Doğrunun_Dikliği.png",
+                "description": "Dik kesişen iki doğrunun eğimleri çarpımının -1 olması durumudur (m1 . m2 = -1)."
+            },
+            {
+                "title": "İki Doğrunun Paralelliği",
+                "img": "images/11. sınıf/2.Tema-Analitik Geometri/İki_Doğrunun_Paralelliği.png",
+                "description": "Düzlemde kesişmeyen doğruların eğimlerinin birbirine eşit olması durumudur (m1 = m2)."
+            },
+            {
+                "title": "İki Nokta Arasındaki Uzaklık",
+                "img": "images/11. sınıf/2.Tema-Analitik Geometri/İki_Nokta_Arasındaki_Uzaklık.png",
+                "description": "Koordinatları bilinen iki nokta arasındaki dik uzaklığı veren Pisagor tabanlı formüldür [√((x2-x1)² + (y2-y1)²)]."
+            }
+        ],
+        "3.Tema-Fonksiyonlarda Uygulamalar": [
+            {
+                "title": "Dönüşüm",
+                "img": "images/11. sınıf/3.Tema-Fonksiyonlarda Uygulamalar/Dönüşüm.png",
+                "description": "Bir fonksiyonun grafiğinin öteleme, simetri alma veya dönme işlemleriyle konumunun veya biçiminin değiştirilmesidir."
+            },
+            {
+                "title": "Ortalama Değişim Hızı",
+                "img": "images/11. sınıf/3.Tema-Fonksiyonlarda Uygulamalar/Ortalama_Değişim_Hızı.png",
+                "description": "Bir fonksiyonun [a, b] aralığındaki çıktı farkının girdi farkına oranıdır [ (f(b)-f(a))/(b-a) ]."
+            },
+            {
+                "title": "Parabol",
+                "img": "images/11. sınıf/3.Tema-Fonksiyonlarda Uygulamalar/Parabol.png",
+                "description": "İkinci dereceden f(x) = ax² + bx + c fonksiyonlarının grafiğidir."
+            },
+            {
+                "title": "Simetri",
+                "img": "images/11. sınıf/3.Tema-Fonksiyonlarda Uygulamalar/Simetri.png",
+                "description": "Grafiğin bir noktaya veya doğruya göre katlandığında çakışması durumudur."
+            },
+            {
+                "title": "Simetri Ekseni",
+                "img": "images/11. sınıf/3.Tema-Fonksiyonlarda Uygulamalar/Simetri_Ekseni.png",
+                "description": "Parabolü iki eşit parçaya bölen x = -b/(2a) doğrusudur."
+            },
+            {
+                "title": "Tepe Noktası",
+                "img": "images/11. sınıf/3.Tema-Fonksiyonlarda Uygulamalar/Tepe_Noktası.png",
+                "description": "Parabolün yön değiştirdiği, en büyük veya en küçük değerini aldığı T(r, k) noktasıdır."
+            },
+            {
+                "title": "Öteleme",
+                "img": "images/11. sınıf/3.Tema-Fonksiyonlarda Uygulamalar/Öteleme.png",
+                "description": "Grafiğin biçimi bozulmadan eksenler boyunca sağa, sola, yukarı veya aşağı kaydırılmasıdır."
+            },
+            {
+                "title": "İkinci Dereceden Fonksiyon",
+                "img": "images/11. sınıf/3.Tema-Fonksiyonlarda Uygulamalar/İkinci_Dereceden_Fonksiyon.png",
+                "description": "a ≠ 0 olmak üzere f(x) = ax² + bx + c biçimindeki fonksiyonlardır."
+            }
+        ],
+        "4.Tema-Denklem ve Eşitsizlik Sistemleri": [
+            {
+                "title": "2.Dereceden Eşitsizlikler",
+                "img": "images/11. sınıf/4.Tema-Denklem ve Eşitsizlik Sistemleri/2.Dereceden_Eşitsizlikler.png",
+                "description": "ax² + bx + c > 0 veya < 0 şeklindeki, işaret tablosu yardımıyla çözülen ifadelerdir."
+            },
+            {
+                "title": "Ana Doğru (Koni)",
+                "img": "images/11. sınıf/4.Tema-Denklem ve Eşitsizlik Sistemleri/Ana_Doğru_(Koni).png",
+                "description": "Koninin tepe noktasından taban çemberinin üzerindeki bir noktaya birleştiren doğru parçasıdır."
+            },
+            {
+                "title": "Bağımlı Olay",
+                "img": "images/11. sınıf/4.Tema-Denklem ve Eşitsizlik Sistemleri/Bağımlı_Olay.png",
+                "description": "Bir olayın gerçekleşme olasılığının diğer olayın sonucuna bağlı olduğu olaylardır."
+            },
+            {
+                "title": "Bağımsız Olay",
+                "img": "images/11. sınıf/4.Tema-Denklem ve Eşitsizlik Sistemleri/Bağımsız_Olay.png",
+                "description": "Gerçekleşmesi diğer olayın gerçekleşme olasılığını değiştirmeyen olaylardır."
+            },
+            {
+                "title": "Bileşik Olay",
+                "img": "images/11. sınıf/4.Tema-Denklem ve Eşitsizlik Sistemleri/Bileşik_Olay.png",
+                "description": "İki veya daha fazla basit olayın birleşimiyle oluşan olaydır."
+            },
+            {
+                "title": "Deneysel Olasılık",
+                "img": "images/11. sınıf/4.Tema-Denklem ve Eşitsizlik Sistemleri/Deneysel_Olasılık.png",
+                "description": "Bir olayın gerçekleşme olasılığının yapılan deneylerin sonuçlarına göre hesaplanmasıdır."
+            },
+            {
+                "title": "Dik Dairesel Koni",
+                "img": "images/11. sınıf/4.Tema-Denklem ve Eşitsizlik Sistemleri/Dik_Dairesel_Koni.png",
+                "description": "Tabanı daire olan ve tepe noktasından inen dikmenin taban merkezinden geçtiği 3 boyutlu cisimdir."
+            },
+            {
+                "title": "Dik Dairesel Silindir",
+                "img": "images/11. sınıf/4.Tema-Denklem ve Eşitsizlik Sistemleri/Dik_Dairesel_Silindir.png",
+                "description": "Tabanları eş ve paralel iki daireden oluşan dik geometrik cisimdir."
+            },
+            {
+                "title": "Koşullu Olasılık",
+                "img": "images/11. sınıf/4.Tema-Denklem ve Eşitsizlik Sistemleri/Koşullu_Olasılık.png",
+                "description": "Bir B olayı gerçekleştiğinde A olayının gerçekleşme olasılığıdır."
+            },
+            {
+                "title": "Küre",
+                "img": "images/11. sınıf/4.Tema-Denklem ve Eşitsizlik Sistemleri/Küre.png",
+                "description": "Uzayda sabit bir noktaya eşit uzaklıktaki noktaların oluşturduğu 3 boyutlu cisimdir."
+            },
+            {
+                "title": "Teorik Olasılık",
+                "img": "images/11. sınıf/4.Tema-Denklem ve Eşitsizlik Sistemleri/Teorik_Olasılık.png",
+                "description": "Deney yapmadan, matematiksel hesaplamalar ve mantık yoluyla bulunan olasılık değeridir."
+            },
+            {
+                "title": "Teğet Noktası",
+                "img": "images/11. sınıf/4.Tema-Denklem ve Eşitsizlik Sistemleri/Teğet_Noktası.png",
+                "description": "Bir doğrunun bir eğriye veya çembere dokunduğu tek ortak noktadır."
+            }
+        ],
+        "5.Tema-Çember ve Daire": [
+            {
+                "title": "Daire",
+                "img": "images/11. sınıf/5.Tema-Çember ve Daire/Daire.png",
+                "description": "Çember ile çemberin iç bölgesinin birleşiminden oluşan alanlı yüzeydir."
+            },
+            {
+                "title": "Daire Dilimi",
+                "img": "images/11. sınıf/5.Tema-Çember ve Daire/Daire_Dilimi.png",
+                "description": "Dairede bir merkez açının kolları ve gördüğü yay arasında kalan sınırlı alandır."
+            },
+            {
+                "title": "Kesen",
+                "img": "images/11. sınıf/5.Tema-Çember ve Daire/Kesen.png",
+                "description": "Çemberi iki farklı noktada kesip geçen doğrudur."
+            },
+            {
+                "title": "Kiriş",
+                "img": "images/11. sınıf/5.Tema-Çember ve Daire/Kiriş.png",
+                "description": "Çember üzerindeki farklı iki noktayı birleştiren doğru parçasıdır."
+            },
+            {
+                "title": "Merkez",
+                "img": "images/11. sınıf/5.Tema-Çember ve Daire/Merkez.png",
+                "description": "Çember veya kürenin tüm noktalarına eşit uzaklıkta bulunan orta noktasıdır."
+            },
+            {
+                "title": "Merkez Açı",
+                "img": "images/11. sınıf/5.Tema-Çember ve Daire/Merkez_Açı.png",
+                "description": "Köşesi çemberin merkezinde olan açıdır. Ölçüsü gördüğü yayın ölçüsüne eşittir."
+            },
+            {
+                "title": "Teğet-Kiriş Açı",
+                "img": "images/11. sınıf/5.Tema-Çember ve Daire/Teğet-Kiriş_Açı.png",
+                "description": "Köşesi çember üzerinde olan, bir kolu teğet diğer kolu kiriş olan açıdır."
+            },
+            {
+                "title": "Teğet",
+                "img": "images/11. sınıf/5.Tema-Çember ve Daire/Teğet.png",
+                "description": "Çembere veya eğriye sadece tek bir noktada dokunan doğrudur."
+            },
+            {
+                "title": "Teğet Parçası",
+                "img": "images/11. sınıf/5.Tema-Çember ve Daire/Teğet_Parçası.png",
+                "description": "Çemberin dışındaki bir noktadan değme noktasına kadar uzanan doğru parçasıdır."
+            },
+            {
+                "title": "Yarıçap",
+                "img": "images/11. sınıf/5.Tema-Çember ve Daire/Yarıçap.png",
+                "description": "Çemberin merkezi ile üzerindeki herhangi bir noktayı birleştiren doğru parçasıdır (r)."
+            },
+            {
+                "title": "Yay",
+                "img": "images/11. sınıf/5.Tema-Çember ve Daire/Yay.png",
+                "description": "Çember üzerindeki iki nokta arasında kalan eğri çember parçasıdır."
+            },
+            {
+                "title": "Yay Uzunluğu",
+                "img": "images/11. sınıf/5.Tema-Çember ve Daire/Yay_Uzunluğu.png",
+                "description": "Çember yayının birim cinsinden uzunluğudur [ (2πr.α)/360 ]."
+            },
+            {
+                "title": "Çap",
+                "img": "images/11. sınıf/5.Tema-Çember ve Daire/Çap.png",
+                "description": "Merkezden geçen ve çemberi iki eşit parçaya bölen en uzun kiriştir (R = 2r)."
+            },
+            {
+                "title": "Çember",
+                "img": "images/11. sınıf/5.Tema-Çember ve Daire/Çember.png",
+                "description": "Düzlemde sabit bir noktaya eşit uzaklıkta bulunan noktaların kümesidir."
+            },
+            {
+                "title": "Çevre Açı",
+                "img": "images/11. sınıf/5.Tema-Çember ve Daire/Çevre_Açı.png",
+                "description": "Köşesi çember üzerinde olan ve kolları çemberi kesen açıdır. Ölçüsü gördüğü yayın yarısıdır."
+            }
+        ],
+        "6.Tema-Katı Cisimler": [
+            {
+                "title": "Dik Dairesel Koni",
+                "img": "images/11. sınıf/6.Tema-Katı Cisimler/Dik_Dairesel_Koni.png",
+                "description": "Tabanı daire olan, yükseklik ayağı taban merkezine düşen konidir."
+            },
+            {
+                "title": "Dik Dairesel Silindir",
+                "img": "images/11. sınıf/6.Tema-Katı Cisimler/Dik_Dairesel_Silindir.png",
+                "description": "Taban dairelerine dik doğrularla birleştirilmiş silindirdir."
+            },
+            {
+                "title": "Küre",
+                "img": "images/11. sınıf/6.Tema-Katı Cisimler/Küre.png",
+                "description": "Uzayda sabit bir O noktasına r kadar uzaklıktaki tüm noktaların oluşturduğu geometrik cisimdir."
+            }
+        ],
+        "7.Tema-Olasılık": [
+            {
+                "title": "Bağımlı Olay",
+                "img": "images/11. sınıf/7.Tema-Olasılık/Bağımlı_Olay.png",
+                "description": "İlk olayın sonucunun ikinci olayın olasılığını değiştirdiği durumlardır."
+            },
+            {
+                "title": "Bağımsız Olay",
+                "img": "images/11. sınıf/7.Tema-Olasılık/Bağımsız_Olay.png",
+                "description": "Birbirinin gerçekleşmesini etkilemeyen olaylardır."
+            },
+            {
+                "title": "Bileşik Olay",
+                "img": "images/11. sınıf/7.Tema-Olasılık/Bileşik_Olay.png",
+                "description": "A ve B olaylarının birlikte veya ardışık gerçekleştiği durumlardır."
+            },
+            {
+                "title": "Koşullu Olasılık",
+                "img": "images/11. sınıf/7.Tema-Olasılık/Koşullu_Olasılık.png",
+                "description": "Bir olayın gerçekleşmiş olduğu bilgisiyle başka bir olayın olasılığının hesaplanmasıdır."
+            }
+        ]
+    },
+    "12.sınıf": {
+        "1.Tema-Üstel ve Logaritmik Fonksiyonlar": [
+            {
+                "title": "Doğal Logaritma",
+                "img": "images/12. sınıf/1.Tema-Üstel ve Logaritmik Fonksiyonlar/Doğal_Logaritma.png",
+                "description": "Tabanı e (Euler sayısı ≈ 2.718) olan logaritma fonksiyonudur (ln x)."
+            },
+            {
+                "title": "Logaritma Fonksiyonu",
+                "img": "images/12. sınıf/1.Tema-Üstel ve Logaritmik Fonksiyonlar/Logaritma_Fonksiyonu.png",
+                "description": "Üstel fonksiyonun tersi olan y = logₐx biçimindeki fonksiyondur."
+            },
+            {
+                "title": "Logaritmik Denklem",
+                "img": "images/12. sınıf/1.Tema-Üstel ve Logaritmik Fonksiyonlar/Logaritmik_Denklem.png",
+                "description": "Bilinmeyenin logaritma sembolünün içinde veya tabanında bulunduğu denklemlerdir."
+            },
+            {
+                "title": "Üstel Denklem",
+                "img": "images/12. sınıf/1.Tema-Üstel ve Logaritmik Fonksiyonlar/Üstel_Denklem.png",
+                "description": "Bilinmeyenin üs (kuvvet) konumunda yer aldığı denklemlerdir."
+            },
+            {
+                "title": "Üstel Fonksiyon",
+                "img": "images/12. sınıf/1.Tema-Üstel ve Logaritmik Fonksiyonlar/Üstel_Fonksiyon.png",
+                "description": "a > 0 ve a ≠ 1 olmak üzere f(x) = aˣ biçimindeki fonksiyondur."
+            }
+        ],
+        "2.Tema-Diziler": [
+            {
+                "title": "Aritmetik Dizi",
+                "img": "images/12. sınıf/2.Tema-Diziler/Aritmetik_Dizi.png",
+                "description": "Ardışık terimleri arasındaki farkı sabit (d) olan dizilerdir."
+            },
+            {
+                "title": "Dizi",
+                "img": "images/12. sınıf/2.Tema-Diziler/Dizi.png",
+                "description": "Tanım kümesi pozitif tam sayılar (Z⁺) olan fonksiyonlara dizi denir."
+            },
+            {
+                "title": "Dönme Açısı",
+                "img": "images/12. sınıf/2.Tema-Diziler/Dönme_Açısı.png",
+                "description": "Bir şeklin bir merkez etrafında döndürüldüğü açı miktarıdır."
+            },
+            {
+                "title": "Dönme Merkezi - Kopya",
+                "img": "images/12. sınıf/2.Tema-Diziler/Dönme_Merkezi - Kopya.png",
+                "description": "Dönme dönüşümü yapılırken sabit tutulan merkez noktadır."
+            },
+            {
+                "title": "Dönüşüm",
+                "img": "images/12. sınıf/2.Tema-Diziler/Dönüşüm.png",
+                "description": "Düzlemdeki noktaları belirli kurallara göre yeni noktalara eşleyen öteleme, dönme, simetri gibi fonksiyonlardır."
+            },
+            {
+                "title": "Fibonacci Dizisi",
+                "img": "images/12. sınıf/2.Tema-Diziler/Fibonacci_Dizisi.png",
+                "description": "İlk iki terimi 1 olan ve her terimi kendinden önceki iki terimin toplamına eşit olan dizidir (1, 1, 2, 3, 5, 8...)."
+            },
+            {
+                "title": "Geometrik Dizi",
+                "img": "images/12. sınıf/2.Tema-Diziler/Geometrik_Dizi.png",
+                "description": "Ardışık terimleri arasındaki oranı sabit (r) olan dizilerdir."
+            },
+            {
+                "title": "Sabit Dizi",
+                "img": "images/12. sınıf/2.Tema-Diziler/Sabit_Dizi.png",
+                "description": "Bütün terimleri birbirine eşit olan dizidir (aₙ = c)."
+            },
+            {
+                "title": "Simetri",
+                "img": "images/12. sınıf/2.Tema-Diziler/Simetri.png",
+                "description": "Bir nesnenin bir doğruya veya noktaya göre yansımasının alınmasıdır."
+            },
+            {
+                "title": "Simetri Ekseni",
+                "img": "images/12. sınıf/2.Tema-Diziler/Simetri_Ekseni.png",
+                "description": "Şekli iki eş görüntüye bölen doğru çizgisidir."
+            },
+            {
+                "title": "Sonlu Dizi",
+                "img": "images/12. sınıf/2.Tema-Diziler/Sonlu_Dizi.png",
+                "description": "Terim sayısı sınırlı olan dizilerdir."
+            },
+            {
+                "title": "Trigonometrik Denklem",
+                "img": "images/12. sınıf/2.Tema-Diziler/Trigonometrik_Denklem.png",
+                "description": "İçinde trigonometrik fonksiyonlar bulunduran ve bilinmeyen açıyı bulmayı hedefleyen denklemlerdir."
+            },
+            {
+                "title": "Öteleme",
+                "img": "images/12. sınıf/2.Tema-Diziler/Öteleme.png",
+                "description": "Bir şeklin yönü ve boyutu değişmeden düzlemde kaydırılmasıdır."
+            }
+        ],
+        "3.Tema-Trigonometri": [
+            {
+                "title": "Trigonometrik Denklem",
+                "img": "images/12. sınıf/3.Tema-Trigonometri/Trigonometrik_Denklem.png",
+                "description": "Bilinmeyeni trigonometrik fonksiyon içinde olan denklemlerdir."
+            }
+        ],
+        "4.Tema-Dönüşümler": [
+            {
+                "title": "Dönme Açısı",
+                "img": "images/12. sınıf/4.Tema-Dönüşümler/Dönme_Açısı.png",
+                "description": "Dönme dönüşümünde nesnenin saat yönünde veya tersinde kaç derece döndüğünü belirten açıdır."
+            },
+            {
+                "title": "Dönme Merkezi",
+                "img": "images/12. sınıf/4.Tema-Dönüşümler/Dönme_Merkezi.png",
+                "description": "Etrafında dönme hareketinin gerçekleştiği sabit noktadır."
+            },
+            {
+                "title": "Dönüşüm",
+                "img": "images/12. sınıf/4.Tema-Dönüşümler/Dönüşüm.png",
+                "description": "Öteleme, dönme ve yansıma hareketlerinin genel adıdır."
+            },
+            {
+                "title": "Simetri",
+                "img": "images/12. sınıf/4.Tema-Dönüşümler/Simetri.png",
+                "description": "Nokta veya doğruya göre eşit uzaklıktaki yansıma görüntüsüdür."
+            },
+            {
+                "title": "Simetri Ekseni",
+                "img": "images/12. sınıf/4.Tema-Dönüşümler/Simetri_Ekseni.png",
+                "description": "Görüntü ile nesneyi ortalayan dik açıortay doğrusudur."
+            },
+            {
+                "title": "Öteleme",
+                "img": "images/12. sınıf/4.Tema-Dönüşümler/Öteleme.png",
+                "description": "Noktanın x ve y koordinatlarına sabit değerler eklenerek yer değiştirmesidir."
+            }
+        ],
+        "5.Tema-Türev": [
+            {
+                "title": "Anlık Değişim Oranı",
+                "img": "images/12. sınıf/5.Tema-Türev/Anlık_Değişim_Oranı.png",
+                "description": "Bir fonksiyonun tek bir andaki/noktadaki değişim hızıdır (türevin tanımı)."
+            },
+            {
+                "title": "Bir Noktada Limit",
+                "img": "images/12. sınıf/5.Tema-Türev/Bir_Noktada_Limit.png",
+                "description": "x bir a değerine sağdan ve soldan yaklaşırken f(x)'in yaklaştığı reel sayı değeridir."
+            },
+            {
+                "title": "Ekstremum Nokta",
+                "img": "images/12. sınıf/5.Tema-Türev/Ekstremum_Nokta.png",
+                "description": "Fonksiyonun yerel maksimum ve yerel minimum noktalarının genel adıdır."
+            },
+            {
+                "title": "Kritik Nokta",
+                "img": "images/12. sınıf/5.Tema-Türev/Kritik_Nokta.png",
+                "description": "Fonksiyonun türevinin 0 olduğu veya türevinin bulunmadığı noktalardır."
+            },
+            {
+                "title": "Mutlak Maksimum",
+                "img": "images/12. sınıf/5.Tema-Türev/Mutlak_Maksimum.png",
+                "description": "Fonksiyonun tüm tanım kümesinde alabileceği en büyük değerdir."
+            },
+            {
+                "title": "Mutlak Minimum",
+                "img": "images/12. sınıf/5.Tema-Türev/Mutlak_Minimum.png",
+                "description": "Fonksiyonun tüm tanım kümesinde alabileceği en küçük değerdir."
+            },
+            {
+                "title": "Sağdan Limit",
+                "img": "images/12. sınıf/5.Tema-Türev/Sağdan_Limit.png",
+                "description": "x değerine a'dan büyük değerlerle yaklaşırken f(x)'in yaklaştığı değerdir."
+            },
+            {
+                "title": "Sağdan Türev",
+                "img": "images/12. sınıf/5.Tema-Türev/Sağdan_Türev.png",
+                "description": "Bir noktanın sağ tarafındaki teğetinin eğimidir."
+            },
+            {
+                "title": "Soldan Limit",
+                "img": "images/12. sınıf/5.Tema-Türev/Soldan_Limit.png",
+                "description": "x değerine a'dan küçük değerlerle yaklaşırken f(x)'in yaklaştığı değerdir."
+            },
+            {
+                "title": "Soldan Türev",
+                "img": "images/12. sınıf/5.Tema-Türev/Soldan_Türev.png",
+                "description": "Bir noktanın sol tarafındaki teğetinin eğimidir."
+            },
+            {
+                "title": "Süreklilik",
+                "img": "images/12. sınıf/5.Tema-Türev/Süreklilik.png",
+                "description": "Bir noktada limitin var olması ve bu limit değerinin fonksiyonun o noktadaki görüntüsüne eşit olması durumudur."
+            },
+            {
+                "title": "Teğetin Eğimi",
+                "img": "images/12. sınıf/5.Tema-Türev/Teğetin_Eğimi.png",
+                "description": "Eğriye x = a noktasında çizilen teğet doğrusunun eğimidir ve f'(a) değerine eşittir."
+            },
+            {
+                "title": "Türev",
+                "img": "images/12. sınıf/5.Tema-Türev/Türev.png",
+                "description": "Fonksiyonun grafiğine herhangi bir noktada çizilen teğetin eğimini veren bağıntıdır."
+            },
+            {
+                "title": "Yerel Maksimum",
+                "img": "images/12. sınıf/5.Tema-Türev/Yerel_Maksimum.png",
+                "description": "Fonksiyonun artanlıktan azalanlığa geçtiği tepe noktasıdır."
+            },
+            {
+                "title": "Yerel Minimum",
+                "img": "images/12. sınıf/5.Tema-Türev/Yerel_Minimum.png",
+                "description": "Fonksiyonun azalanlıktan artanlığa geçtiği çukur noktasıdır."
+            }
+        ],
+        "6.Tema-İntegral": [
+            {
+                "title": "Belirli İntegral",
+                "img": "images/12. sınıf/6.Tema-İntegral/Belirli_İntegral.png",
+                "description": "Alt ve üst sınırları belli olan, eğri altında kalan net alanı hesaplayan integraldir."
+            },
+            {
+                "title": "Belirsiz İntegral",
+                "img": "images/12. sınıf/6.Tema-İntegral/Belirsiz_İntegral.png",
+                "description": "Türevi bilinen bir fonksiyonun aslını bulma (ters türev) işlemidir."
+            },
+            {
+                "title": "Riemann Toplamı",
+                "img": "images/12. sınıf/6.Tema-İntegral/Riemann_Toplamı.png",
+                "description": "Eğri altındaki alanı dikdörtgenlere bölerek yaklaşık olarak hesaplama yöntemidir."
+            },
+            {
+                "title": "Ters Türev",
+                "img": "images/12. sınıf/6.Tema-İntegral/Ters_Türev.png",
+                "description": "Türevi f(x) olan F(x) fonksiyonunu bulma işlemidir."
+            },
+            {
+                "title": "İntegral Sabiti",
+                "img": "images/12. sınıf/6.Tema-İntegral/İntegral_Sabiti.png",
+                "description": "Belirsiz integral sonucunda türevi sıfır olan sabit sayıları temsil eden +C değeridir."
+            }
+        ],
+        "7.Tema-Analitik Geometri": [
+            {
+                "title": "Çemberin Genel Denklemi",
+                "img": "images/12. sınıf/7.Tema-Analitik Geometri/Çemberin_Genel_Denklemi.png",
+                "description": "x² + y² + Dx + Ey + F = 0 şeklinde ifade edilen çember denklemidir."
+            },
+            {
+                "title": "Çemberin Standart Denklemi",
+                "img": "images/12. sınıf/7.Tema-Analitik Geometri/Çemberin_Standart_Denklemi.png",
+                "description": "Merkezi M(a, b) ve yarıçapı r olan çemberin (x - a)² + (y - b)² = r² şeklindeki denklemidir."
+            }
+        ]
+    },
+    "9. sınıf": {
+    "1.Tema-Sayılar": [
+        {
+            "title": "Alt Küme Sembol",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Alt_Küme_Sembol.png",
+            "description": "Bir A kümesinin tüm elemanları B kümesinin de elemanı ise A, B'nin alt kümesidir ve ⊆ sembolü ile gösterilir."
+        },
+        {
+            "title": "Alt Küme Şema",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Alt_Küme_Şema.png",
+            "description": "Alt küme ilişkisinin Venn şemasında bir kapalı eğrinin tamamen diğer kapalı eğrinin içinde kalması şeklinde gösterilmesidir."
+        },
+        {
+            "title": "Ancak ve Ancak İşareti",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Ancak_ve_Ancak_İşareti.png",
+            "description": "İki yönlü koşullu önermelerde kullanılan ve ⇔ sembolü ile gösterilen mantık bağlacıdır."
+        },
+        {
+            "title": "Açık Aralık",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Açık_Aralık.png",
+            "description": "Sınır değerlerinin aralığa dahil edilmediği gerçek sayı kümesidir; (a, b) şeklinde gösterilir."
+        },
+        {
+            "title": "Bazı Sembolü",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Bazı_Sembolü.png",
+            "description": "En az bir elemanın verilen özelliği sağladığını ifade eden varlıksal niceleyicidir ve ∃ sembolü ile gösterilir."
+        },
+        {
+            "title": "Bilimsel Gösterim",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Bilimsel_Gösterim.png",
+            "description": "Çok büyük veya çok küçük sayıların 1 ≤ |a| < 10 olmak üzere a · 10ⁿ şeklinde yazılmasıdır."
+        },
+        {
+            "title": "Birleşim",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Birleşim.png",
+            "description": "İki veya daha fazla kümenin tüm elemanlarının bir araya getirilmesiyle oluşan yeni kümedir."
+        },
+        {
+            "title": "Birleşim Sembolü",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Birleşim_Sembolü.png",
+            "description": "Kümeler arasındaki birleşim işlemini ifade eden '∪' sembolüdür."
+        },
+        {
+            "title": "Boş Küme",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Boş_Küme.png",
+            "description": "Hiçbir elemanı bulunmayan kümedir."
+        },
+        {
+            "title": "Boş Küme Sembolü",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Boş_Küme_Sembolü.png",
+            "description": "Boş kümeyi temsil etmek için kullanılan 'Ø' veya '{}' sembolleridir."
+        },
+        {
+            "title": "Bütün,Her",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Bütün,Her.png",
+            "description": "Kümedeki tüm elemanların sağladığı durumları ifade eden evrensel niceleyicidir ve ∀ sembolü ile gösterilir."
+        },
+        {
+            "title": "Büyüktür veya Eşittir İşareti",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Büyüktür_veya_Eşittir_İşareti.png",
+            "description": "Bir niceliğin diğerinden büyük veya ona eşit olduğunu belirten '≥' sembolüdür."
+        },
+        {
+            "title": "Büyüktür İşareti",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Büyüktür_İşareti.png",
+            "description": "Bir niceliğin diğerinden kesin olarak büyük olduğunu belirten '>' sembolüdür."
+        },
+        {
+            "title": "Eleman",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Eleman.png",
+            "description": "Bir kümeyi oluşturan nesnelerin veya varlıkların her biridir."
+        },
+        {
+            "title": "Elemanı Değil Sembolü",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Elemanı_Değil_Sembolü.png",
+            "description": "Bir nesnenin belirtilen kümenin parçası olmadığını ifade eden '∉' sembolüdür."
+        },
+        {
+            "title": "Elemanı Sembolü",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Elemanı_Sembolü.png",
+            "description": "Bir nesnenin belirtilen kümeye ait olduğunu ifade eden '∈' sembolüdür."
+        },
+        {
+            "title": "Eşit",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Eşit.png",
+            "description": "Aynı elemanlara sahip olan veya değerce birbirinin aynı olan niceliklerdir."
+        },
+        {
+            "title": "Eşit Değil İşareti",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Eşit_Değil_İşareti.png",
+            "description": "İki büyüklüğün birbirine eşit olmadığını belirten '≠' sembolüdür."
+        },
+        {
+            "title": "Eşit İşareti",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Eşit_İşareti.png",
+            "description": "İki ifadenin veya değerin denkliğini belirten '=' sembolüdür."
+        },
+        {
+            "title": "Eşitlik İşareti",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Eşitlik_İşareti.png",
+            "description": "Matematiksel ifadelerin birbirine eşit olduğunu gösteren '=' simgesidir."
+        },
+        {
+            "title": "Fark",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Fark.png",
+            "description": "Bir A kümesinde olup B kümesinde olmayan elemanların oluşturduğu kümedir (A - B veya A \\ B)."
+        },
+        {
+            "title": "Kapalı Aralık",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Kapalı_Aralık.png",
+            "description": "Sınır değerlerinin de aralığa dahil edildiği gerçek sayı kümesidir; [a, b] şeklinde gösterilir."
+        },
+        {
+            "title": "Kesişim",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Kesişim.png",
+            "description": "İki veya daha fazla kümenin tüm ortak elemanlarından oluşan yeni kümedir."
+        },
+        {
+            "title": "Kesişim Sembolü",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Kesişim_Sembolü.png",
+            "description": "Kümeler arasındaki ortak elemanları gösteren '∩' sembolüdür."
+        },
+        {
+            "title": "Koşullu Önerme (İse)",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Koşullu_Önerme_(İse).png",
+            "description": "p ise q biçiminde ifade edilen ve '⇒' sembolü ile gösterilen, p doğru q yanlışken yanlış olan mantık önermesidir."
+        },
+        {
+            "title": "Küme",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Küme.png",
+            "description": "İyi tanımlanmış, birbirinden farklı nesneler topluluğuna denir."
+        },
+        {
+            "title": "Küme Sembolü",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Küme_Sembolü.png",
+            "description": "Kümelerin elemanlarını bir arada göstermek için kullanılan liste yöntemi parantezi olan '{ }' sembolüdür."
+        },
+        {
+            "title": "Kümede Fark İşlemi",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Kümede_Fark_İşlemi.png",
+            "description": "İki kümenin ortak olmayan elemanlarını bulmak için yapılan çıkarma benzeri küme işlemidir."
+        },
+        {
+            "title": "Küp Toplamı ve Farkı",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Küp_Toplamı_ve_Farkı.png",
+            "description": "a³ + b³ = (a + b)(a² - ab + b²) ve a³ - b³ = (a - b)(a² + ab + b²) özdeşlikleridir."
+        },
+        {
+            "title": "Küçüktür veya Eşittir İşareti",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Küçüktür_veya_Eşittir_İşareti.png",
+            "description": "Bir niceliğin diğerinden küçük veya ona eşit olduğunu belirten '≤' sembolüdür."
+        },
+        {
+            "title": "Küçüktür İşareti",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Küçüktür_İşareti.png",
+            "description": "Bir niceliğin diğerinden küçük olduğunu belirten '<' sembolüdür."
+        },
+        {
+            "title": "Mutlak Değer",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Mutlak_Değer.png",
+            "description": "Bir gerçek sayının sayı doğrusu üzerinde sıfır noktasına (orijine) olan uzaklığıdır ve |x| şeklinde gösterilir."
+        },
+        {
+            "title": "Tam Kare Farkı",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Tam_Kare_Farkı.png",
+            "description": "İki terimin karelerinin farkını ifade eden cebirsel özdeşliktir."
+        },
+        {
+            "title": "Tam Kare Toplamı",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Tam_Kare_Toplamı.png",
+            "description": "(a + b)² = a² + 2ab + b² biçimindeki tam kare özdeşliğidir."
+        },
+        {
+            "title": "Tam Küp Toplamı ve Farkı",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Tam_Küp_Toplamı_ve_Farkı.png",
+            "description": "(a + b)³ ve (a - b)³ şeklindeki parantez küp açılımlarını veren özdeşliklerdir."
+        },
+        {
+            "title": "Tümleyen",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Tümleyen.png",
+            "description": "Evrensel kümede olup A kümesinde bulunmayan elemanların oluşturduğu kümedir ve A' ile gösterilir."
+        },
+        {
+            "title": "Ve Sembolü",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Ve_Sembolü.png",
+            "description": "Bileşik önermelerde iki bileşenin de doğru olması şartını arayan '∧' mantık bağlacıdır."
+        },
+        {
+            "title": "Veya Sembolü",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Veya_Sembolü.png",
+            "description": "Bileşik önermelerde en az bir doğru bileşenin olmasını yeterli gören '∨' mantık bağlacıdır."
+        },
+        {
+            "title": "Yarı Açık Aralık",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Yarı_Açık_Aralık.png",
+            "description": "Uç noktalarından sadece birinin aralığa dahil edildiği [a, b) veya (a, b] şeklindeki sayı aralıklarıdır."
+        },
+        {
+            "title": "Yarı Kapalı Aralık",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Yarı_Kapalı_Aralık.png",
+            "description": "Bir ucu kapalı diğer ucu açık olan sayı aralığı türüdür."
+        },
+        {
+            "title": "Öyle ki Sembolü",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Öyle_ki_Sembolü.png",
+            "description": "Ortak özellik yöntemiyle küme gösterilirken koşulu belirtmek için kullanılan ':' veya '|' sembolüdür."
+        },
+        {
+            "title": "Üslü Gösterim",
+            "img": "images/9. sınıf/1.Tema-Sayılar/Üslü_Gösterim.png",
+            "description": "Bir sayının kendisiyle tekrarlı çarpımının aⁿ şeklinde kısaca yazılmasıdır."
+        },
+        {
+            "title": "İki Kare Farkı",
+            "img": "images/9. sınıf/1.Tema-Sayılar/İki_Kare_Farkı.png",
+            "description": "a² - b² = (a - b)(a + b) şeklindeki en temel çarpanlara ayırma özdeşliğidir."
+        }
+    ],
+    "2.Tema-Nicelikler ve Değişimler": [
+        {
+            "title": "Artan Azalanlık",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Artan_Azalanlık.png",
+            "description": "Girdi değerleri büyüdükçe çıktıların büyümesi durumuna artanlık, küçülmesi durumuna azalanlık denir."
+        },
+        {
+            "title": "Bağımlı Bağımsız Değişken",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Bağımlı_Bağımsız_Değişken.png",
+            "description": "Değeri serbestçe belirlenen x bağımsız değişken; x'e bağlı olarak değişen y bağımlı değişkendir."
+        },
+        {
+            "title": "Bire Birlik",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Bire_Birlik.png",
+            "description": "Tanım kümesindeki her elemanın değer kümesinde benzersiz ve farklı bir elemana gitmesidir."
+        },
+        {
+            "title": "Değer Kümesi",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Değer_Kümesi.png",
+            "description": "Bir f: A → B fonksiyonunda çıktıların seçildiği hedef B kümesidir."
+        },
+        {
+            "title": "Doğrusal Denklem",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Doğrusal_Denklem.png",
+            "description": "Grafiği analitik düzlemde bir doğru oluşturan ax + by + c = 0 şeklindeki denklemlerdir."
+        },
+        {
+            "title": "Doğrusal Fonksiyon",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Doğrusal_Fonksiyon.png",
+            "description": "f(x) = ax + b şeklinde tanımlanan ve değişim oranı sabit olan fonksiyonlardır."
+        },
+        {
+            "title": "Doğrusal İlişki",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Doğrusal_İlişki.png",
+            "description": "İki değişken arasındaki değişim oranının sabit olduğu oran-orantı bağıntısıdır."
+        },
+        {
+            "title": "Eğim",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Eğim.png",
+            "description": "Bir doğrunun dikliğinin ölçüsüdür; düşey değişimin yatay değişime oranı şeklinde bulunur (m = Δy / Δx)."
+        },
+        {
+            "title": "Eşitsizlik",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Eşitsizlik.png",
+            "description": "İki cebirsel ifadenin küçüktür, büyüktür, küçük eşittir veya büyük eşittir sembolleriyle karşılaştırılmasıdır."
+        },
+        {
+            "title": "Fonksiyon",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Fonksiyon.png",
+            "description": "Tanım kümesindeki her bir elemanı değer kümesindeki yalnız bir elemanla eşleyen ilişki bağıntısıdır."
+        },
+        {
+            "title": "Fonksiyonun Sıfırı",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Fonksiyonun_Sıfırı.png",
+            "description": "f(x) = 0 denklemini sağlayan ve grafiğin x eksenini kestiği noktalardır."
+        },
+        {
+            "title": "Fonksiyonun İşareti",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Fonksiyonun_İşareti.png",
+            "description": "Fonksiyonun f(x) > 0 olduğu (pozitif değerli) ve f(x) < 0 olduğu (negatif değerli) aralıkların incelenmesidir."
+        },
+        {
+            "title": "Görüntü Kümesi",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Görüntü_Kümesi.png",
+            "description": "Tanım kümesindeki elemanların fonksiyon altındaki karşılıklarının oluşturduğu kümedir ve f(A) ile gösterilir."
+        },
+        {
+            "title": "Kat Sayı",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Kat_Sayı.png",
+            "description": "Cebirsel ifadelerde değişkenlerin önünde çarpan olarak bulunan sabit sayılardır."
+        },
+        {
+            "title": "Köklü Fonksiyon",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Köklü_Fonksiyon.png",
+            "description": "Değişkenin kök sembolü içinde yer aldığı f(x) = ⁿ√g(x) biçimindeki fonksiyonlardır."
+        },
+        {
+            "title": "Maksimum ve Minimum Noktaları",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Maksimum_ve_Minimum_Noktaları.png",
+            "description": "Fonksiyonun grafik üzerinde alabileceği en büyük ve en küçük y değerlerine karşılık gelen koordinat noktalarıdır."
+        },
+        {
+            "title": "Mutlak Değer Fonksiyonu",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Mutlak_Değer_Fonksiyonu.png",
+            "description": "İçindeki ifadenin işaretine göre parçalı olarak tanımlanan f(x) = |g(x)| biçimindeki fonksiyondur."
+        },
+        {
+            "title": "Parçalı Fonksiyon",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Parçalı_Fonksiyon.png",
+            "description": "Tanım kümesinin farklı alt aralıklarında farklı kurallarla ifade edilen fonksiyonlardır."
+        },
+        {
+            "title": "Sabit Fonksiyon",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Sabit_Fonksiyon.png",
+            "description": "Tanım kümesindeki tüm elemanları değer kümesindeki tek bir sabit elemana eşleyen f(x) = c fonksiyonudur."
+        },
+        {
+            "title": "Sabit Terim",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Sabit_Terim.png",
+            "description": "Cebirsel ifadelerde değişkene bağlı olmayan yalnız sayı halindeki terimdir."
+        },
+        {
+            "title": "Tanım Kümesi",
+            "img": "images/9. sınıf/2.Tema-Nicelikler ve Değişimler/Tanım_Kümesi.png",
+            "description": "Bir f: A → B fonksiyonunda girdilerin seçildiği ve fonksiyonun tanımlı olduğu ilk A kümesidir."
+        }
+    ],
+    "3.Tema-Geometrik Şekiller": [
+        {
+            "title": "Açı",
+            "img": "images/9. sınıf/3.Tema-Geometrik Şekiller/Açı.png",
+            "description": "Başlangıç noktaları aynı olan iki ışının birleşimiyle oluşan geometrik şekildir."
+        },
+        {
+            "title": "Dar Açılı Üçgen",
+            "img": "images/9. sınıf/3.Tema-Geometrik Şekiller/Dar_Açılı_Üçgen.png",
+            "description": "Üç iç açısının ölçüsü de 90 dereceye kadar (dar açı) olan üçgenlerdir."
+        },
+        {
+            "title": "Dik Açılı Üçgen",
+            "img": "images/9. sınıf/3.Tema-Geometrik Şekiller/Dik_Açılı_Üçgen.png",
+            "description": "İç açılarından biri 90 derece olan üçgendir."
+        },
+        {
+            "title": "Eşkenar Üçgen",
+            "img": "images/9. sınıf/3.Tema-Geometrik Şekiller/Eşkenar_Üçgen.png",
+            "description": "Tüm kenar uzunlukları ve tüm iç açıları (60°) eşit olan düzgün üçgendir."
+        },
+        {
+            "title": "Geniş Açılı Üçgen",
+            "img": "images/9. sınıf/3.Tema-Geometrik Şekiller/Geniş_Açılı_Üçgen.png",
+            "description": "İç açılarından biri 90 dereceden büyük olan üçgendir."
+        },
+        {
+            "title": "Hipotenüs,Kenar",
+            "img": "images/9. sınıf/3.Tema-Geometrik Şekiller/Hipotenüs,Kenar.png",
+            "description": "Dik üçgende 90 derecelik açının karşısındaki en uzun kenara hipotenüs, diğer kenarlara ise dik kenar denir."
+        },
+        {
+            "title": "Karşı Kenar, Komşu Kenar",
+            "img": "images/9. sınıf/3.Tema-Geometrik Şekiller/Karşı Kenar, Komşu Kenar.png",
+            "description": "Dik üçgende seçilen bir dar açının tam karşısında kalan dik kenara karşı kenar, açıya komşu olan dik kenara komşu kenar denir."
+        },
+        {
+            "title": "Taban,Kenar",
+            "img": "images/9. sınıf/3.Tema-Geometrik Şekiller/Taban,Kenar.png",
+            "description": "Geometrik şekillerde üzerinde durulan alt kenar taban, şekli oluşturan doğru parçaları ise kenardır."
+        },
+        {
+            "title": "Çeşitkenar Üçgen",
+            "img": "images/9. sınıf/3.Tema-Geometrik Şekiller/Çeşitkenar_Üçgen.png",
+            "description": "Üç kenar uzunluğu ve üç iç açısı da birbirinden farklı olan üçgendir."
+        },
+        {
+            "title": "İkizkenar Üçgen",
+            "img": "images/9. sınıf/3.Tema-Geometrik Şekiller/İkizkenar_Üçgen.png",
+            "description": "İki kenar uzunluğu ve bu kenarların tabanla yaptığı açılar eşit olan üçgendir."
+        },
+        {
+            "title": "İç Açı ve Dış Açı",
+            "img": "images/9. sınıf/3.Tema-Geometrik Şekiller/İç_Açı_ve_Dış_Açı.png",
+            "description": "Çokgenin içinde kalan açılara iç açı, bir kenarın uzantısı ile komşu kenarın yaptığı açıya dış açı denir."
+        }
+    ],
+    "4.Tema-Eşlik ve Benzerlik": [
+        {
+            "title": "Benzerlik",
+            "img": "images/9. sınıf/4.Tema-Eşlik ve Benzerlik/Benzerlik.png",
+            "description": "Karşılıklı açıları eşit ve karşılıklı kenar uzunlukları orantılı olan iki şeklin durumudur."
+        },
+        {
+            "title": "Dönme Dönüşümü",
+            "img": "images/9. sınıf/4.Tema-Eşlik ve Benzerlik/Dönme_Dönüşümü.png",
+            "description": "Bir şeklin sabit bir merkez etrafında belirli bir açıyla döndürülmesidir."
+        },
+        {
+            "title": "Eşlik",
+            "img": "images/9. sınıf/4.Tema-Eşlik ve Benzerlik/Eşlik.png",
+            "description": "Karşılıklı açıları ve kenar uzunlukları birebir aynı olan şekillerin durumudur (Benzerlik oranı 1'dir)."
+        },
+        {
+            "title": "Pisagor Teoremi",
+            "img": "images/9. sınıf/4.Tema-Eşlik ve Benzerlik/Pisagor_Teoremi.png",
+            "description": "Dik üçgende dik kenarların karelerinin toplamının hipotenüsün karesine eşit olmasıdır (a² + b² = c²)."
+        },
+        {
+            "title": "Tales Teoremi",
+            "img": "images/9. sınıf/4.Tema-Eşlik ve Benzerlik/Tales_Teoremi.png",
+            "description": "Paralel doğruların, iki farklı keseni orantılı parçalara ayırmasını ifade eden temel geometri teoremidir."
+        },
+        {
+            "title": "Yansıma Dönüşümü",
+            "img": "images/9. sınıf/4.Tema-Eşlik ve Benzerlik/Yansıma_Dönüşümü.png",
+            "description": "Bir şeklin simetri eksenine göre katlanıp aynadaki görüntüsünün elde edilmesidir."
+        },
+        {
+            "title": "Öklid Teoremi",
+            "img": "images/9. sınıf/4.Tema-Eşlik ve Benzerlik/Öklid_Teoremi.png",
+            "description": "Dik açıdan hipotenüse inilen yüksekliğin karesinin, hipotenüste böldüğü parçaların çarpımına eşit olmasıdır (h² = p · k)."
+        },
+        {
+            "title": "Öteleme Dönüşümü",
+            "img": "images/9. sınıf/4.Tema-Eşlik ve Benzerlik/Öteleme_Dönüşümü.png",
+            "description": "Bir şeklin duruşu ve boyutu değişmeden belirli bir doğrultuda kaydırılmasıdır."
+        }
+    ],
+    "5.Tema-Algoritma ve Bilişim": [
+        {
+            "title": "Akış Şeması",
+            "img": "images/9. sınıf/5.Tema-Algoritma ve Bilişim/Akış_Şeması.png",
+            "description": "Bir algoritmanın adım adım geometrik semboller ve oklar yardımıyla görselleştirilmesidir."
+        },
+        {
+            "title": "Algoritma",
+            "img": "images/9. sınıf/5.Tema-Algoritma ve Bilişim/Algoritma.png",
+            "description": "Bir problemi çözmek için belirlenen sonlu, mantıksal işlem adımları dizisidir."
+        },
+        {
+            "title": "Mantık Bağlaçlayıcıları",
+            "img": "images/9. sınıf/5.Tema-Algoritma ve Bilişim/Mantık_Bağlaçlayıcıları.png",
+            "description": "Önermeleri birbirine bağlayan 've', 'veya', 'ise', 'ancak ve ancak' gibi bağlaçlardır."
+        },
+        {
+            "title": "Niceleyiciler",
+            "img": "images/9. sınıf/5.Tema-Algoritma ve Bilişim/Niceleyiciler.png",
+            "description": "Önermelerde eleman adedini belirten 'Her' (∀) ve 'Bazı' (∃) sembolleridir."
+        },
+        {
+            "title": "Sözde Kod",
+            "img": "images/9. sınıf/5.Tema-Algoritma ve Bilişim/Sözde_Kod.png",
+            "description": "Algoritmanın komutlarını herhangi bir programlama diline bağlı kalmadan konuşma diliyle yazılmış şeklidir."
+        },
+        {
+            "title": "Çizge",
+            "img": "images/9. sınıf/5.Tema-Algoritma ve Bilişim/Çizge.png",
+            "description": "Düğümler (köşeler) ve bu düğümleri birbirine bağlayan kenarlardan oluşan matematiksel veri yapısıdır (Graph)."
+        },
+        {
+            "title": "Şifreleme",
+            "img": "images/9. sınıf/5.Tema-Algoritma ve Bilişim/Şifreleme.png",
+            "description": "Verilerin güvenliğini sağlamak için matematiksel algoritmalarla okunamaz hale dönüştürülmesidir (Kriptoloji)."
+        }
+    ],
+    "6.Tema-İstatistiksel Araştırma Süreci": [
+        {
+            "title": "Değişebilirlik",
+            "img": "images/9. sınıf/6.Tema-İstatistiksel Araştırma Süreci/Değişebilirlik.png",
+            "description": "Veri değerlerinin birbirinden ve ortalamadan ne kadar farklılık gösterdiğinin veya yayıldığının ölçüsüdür."
+        },
+        {
+            "title": "Evren",
+            "img": "images/9. sınıf/6.Tema-İstatistiksel Araştırma Süreci/Evren.png",
+            "description": "Bir araştırmada incelenmek istenen aynı özelliği taşıyan birey veya nesnelerin oluşturduğu tüm gruptur (Popülasyon)."
+        },
+        {
+            "title": "Histogram",
+            "img": "images/9. sınıf/6.Tema-İstatistiksel Araştırma Süreci/Histogram.png",
+            "description": "Gruplandırılmış sürekli nicel verilerin sütunlar halinde bitişik gösterildiği frekans grafiğidir."
+        },
+        {
+            "title": "Kutu Grafiği",
+            "img": "images/9. sınıf/6.Tema-İstatistiksel Araştırma Süreci/Kutu_Grafiği.png",
+            "description": "Verilerin en küçük, çeyrekler ve en büyük değerlerini bir kutu ve bıyıklar şeklinde gösteren özet grafiktir."
+        },
+        {
+            "title": "Nicel Veri Dağılımı",
+            "img": "images/9. sınıf/6.Tema-İstatistiksel Araştırma Süreci/Nicel_Veri_Dağılımı.png",
+            "description": "Sayısal verilerin (boy, kilo, puan) hangi değerlerde yoğunlaştığını ve nasıl yayıldığını gösteren yapıdır."
+        },
+        {
+            "title": "Standart Sapma",
+            "img": "images/9. sınıf/6.Tema-İstatistiksel Araştırma Süreci/Standart_Sapma.png",
+            "description": "Verilerin aritmetik ortalamadan ne kadar uzakta yayıldığını belirten hassas yayılım ölçüsüdür."
+        },
+        {
+            "title": "Çeyrekler Açıklığı",
+            "img": "images/9. sınıf/6.Tema-İstatistiksel Araştırma Süreci/Çeyrekler_Açıklığı.png",
+            "description": "Üst çeyrek (Q3) ile alt çeyrek (Q1) arasındaki farktır (Q3 - Q1); veri dağılımının merkezindeki %50'lik grubun yayılımını gösterir."
+        },
+        {
+            "title": "Örneklem",
+            "img": "images/9. sınıf/6.Tema-İstatistiksel Araştırma Süreci/Örneklem.png",
+            "description": "Araştırma yapılan evreni temsil etmek üzere o evrenden belirli yöntemlerle seçilen alt gruptur."
+        }
+    ],
+    "7.Tema-Veriden Olasılığa": [
+        {
+            "title": "Ayrık Olay",
+            "img": "images/9. sınıf/7.Tema-Veriden Olasılığa/Ayrık_Olay.png",
+            "description": "Aynı anda gerçekleşmesi mümkün olmayan, ortak çıktısı bulunmayan olaylardır (Kesişimleri boş kümedir)."
+        },
+        {
+            "title": "Ayrık Olmayan Olay",
+            "img": "images/9. sınıf/7.Tema-Veriden Olasılığa/Ayrık_Olmayan_Olay.png",
+            "description": "En az bir ortak çıktısı olan ve aynı anda gerçekleşebilen olaylardır."
+        },
+        {
+            "title": "Deney",
+            "img": "images/9. sınıf/7.Tema-Veriden Olasılığa/Deney.png",
+            "description": "Sonucu önceden kesin olarak bilinmeyen, gözlem veya ölçüm yapmak amacıyla yapılan süreçtir."
+        },
+        {
+            "title": "Deneysel Olasılık",
+            "img": "images/9. sınıf/7.Tema-Veriden Olasılığa/Deneysel_Olasılık.png",
+            "description": "Bir olayın gerçekleşme olasılığının tekrarlanan deney sonuçları ve frekansları üzerinden hesaplanmasıdır."
+        },
+        {
+            "title": "Olay",
+            "img": "images/9. sınıf/7.Tema-Veriden Olasılığa/Olay.png",
+            "description": "Bir deneyin örnek uzayının her bir alt kümesine verilen addır."
+        },
+        {
+            "title": "Teorik Olasılık",
+            "img": "images/9. sınıf/7.Tema-Veriden Olasılığa/Teorik_Olasılık.png",
+            "description": "Deney yapmadan, istenen durum sayısının tüm olası durumların sayısına oranlanmasıyla bulunan olasılıktır."
+        },
+        {
+            "title": "Çıktı",
+            "img": "images/9. sınıf/7.Tema-Veriden Olasılığa/Çıktı.png",
+            "description": "Bir olasılık deneyinde elde edilebilecek muhtemel sonuçların her biridir."
+        },
+        {
+            "title": "Örnek Uzay",
+            "img": "images/9. sınıf/7.Tema-Veriden Olasılığa/Örnek_Uzay.png",
+            "description": "Bir deneyde elde edilebilecek tüm olası çıktıların oluşturduğu kümedir ve E ile gösterilir."
+        }
+      ]
+   }
+}
